@@ -1,30 +1,30 @@
 {
   "schema": 1,
   "channel": "troll-shopping-live",
-  "generatedAt": "2026-12-02T21:57:27.941519+09:00",
+  "generatedAt": "2026-12-04T02:04:30.228177+09:00",
   "timezone": "Asia/Tokyo",
   "daily": {
-    "date": "2026-12-02",
-    "headline": "🎮 今日のゲーム配信",
-    "message": "ゲームデー開催中。無料ゲームと日替わりチャレンジを配信しています。",
+    "date": "2026-12-04",
+    "headline": "🌐 今日のFriend World特集",
+    "message": "Friend Worldデー。友達との交流や共同制作向けソフトを配信中です。",
     "featuredIds": [
-      "troll-arcade",
-      "reaction-test",
-      "clicker",
-      "number-guess",
-      "rps",
-      "snake"
+      "friend-plaza",
+      "friend-house",
+      "map-pinboard",
+      "project-lab",
+      "event-planner",
+      "coin-wallet"
     ],
     "deals": [
       {
-        "id": "reaction-test",
+        "id": "friend-house",
         "price": 0,
-        "label": "ゲームデー"
+        "label": "Friend Day"
       },
       {
-        "id": "troll-arcade",
-        "price": 50,
-        "label": "特別価格"
+        "id": "project-lab",
+        "price": 45,
+        "label": "共同制作割引"
       }
     ]
   },
